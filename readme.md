@@ -8,4 +8,4 @@
 -Modern & refined equipments
 
 
-normally lekheko text
+normally lekheko text some changes here 
